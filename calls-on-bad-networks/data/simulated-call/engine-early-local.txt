@@ -1,0 +1,17 @@
+[   2.9] host: first page 287 ms, in the call with media 372 ms after pressing enter
+[   8.4] mobile-b: first page 1308 ms, in the call with media 765 ms after pressing enter
+[   8.9] mobile-a: first page 1299 ms, in the call with media 769 ms after pressing enter
+[  28.0] bad: first page 10883 ms, in the call with media 2302 ms after pressing enter
+[  59.8] steady, all cameras on | host  | made-up sound 0.0% | video fps 20/20/14 | frozen 7.1 s of 25 | sends 35 fps | rtt 10 ms host/udp
+[  59.8] steady, all cameras on | mobile-b  | made-up sound 0.2% | video fps 20/14/20 | frozen 6.8 s of 25 | sends 35 fps | rtt 62 ms host/udp
+[  59.8] steady, all cameras on | mobile-a   | made-up sound 0.1% | video fps 20/14/20 | frozen 6.7 s of 25 | sends 35 fps | rtt 65 ms host/udp
+[  59.8] steady, all cameras on | bad  | made-up sound 0.3% | video fps 17/14/13 | frozen 3.8 s of 25 | sends 30 fps | rtt 170 ms host/udp
+[  62.5] mobile-a changes network (1 s without any): sound back after 1979 ms
+[  80.0]    host hears that person again after -1 ms (-1 = never interrupted for the host overall)
+[ 109.6] bad-line person refreshes: sound back after 23589 ms, mic on
+[ 109.7] browser crash: gone from the host's screen after 52 ms
+[ 122.9] bad line fully dead for 10 s: sound back 42 ms after the line returned
+[ 148.0] cameras off, voice only | host  | made-up sound 0.0% | video fps 0/0/0/0 | frozen 0.0 s of 16 | sends 0 fps | rtt 10 ms host/udp
+[ 148.0] cameras off, voice only | mobile-a   | made-up sound 0.0% | video fps 0/0/0/0 | frozen 0.0 s of 16 | sends 0 fps | rtt 66 ms host/udp
+[ 148.0] cameras off, voice only | bad  | made-up sound 0.0% | video fps 0/0/0 | frozen 0.0 s of 16 | sends 0 fps | rtt 1032 ms host/udp
+[ 149.6] done

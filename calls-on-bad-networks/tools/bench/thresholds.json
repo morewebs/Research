@@ -1,0 +1,32 @@
+{
+  "_note": "SUGGESTED thresholds, for the owner to adjust. audible = share of time a voice was really playing; conceal = concealedSamples minus silentConcealedSamples over totalSamplesReceived. 'in' = what the impaired person receives, 'out' = what others get from them, 'others' = pairs that do not involve them. Operators: [\">=\", x] or [\"<=\", x].",
+  "_all": {
+    "othersAudible": [">=", 99], "othersSilenceMs": ["<=", 500], "manual": ["<=", 0]
+  },
+  "clean":            { "joinMs": ["<=", 2000], "joinHeardMs": ["<=", 2000], "inAudible": [">=", 99.5], "outAudible": [">=", 99.5], "inSilenceMs": ["<=", 200], "outSilenceMs": ["<=", 200], "inConceal": ["<=", 0.5], "camFps": [">=", 15], "camFreeze": ["<=", 1] },
+
+  "switch-":          { "soundBackMedianMs": ["<=", 1000], "soundBackWorstMs": ["<=", 1000] },
+
+  "loss-10-":         { "inAudible": [">=", 99], "outAudible": [">=", 99], "inConceal": ["<=", 2], "outConceal": ["<=", 2], "inSilenceMs": ["<=", 300], "outSilenceMs": ["<=", 300], "camFps": [">=", 12], "camFreeze": ["<=", 3] },
+  "loss-20-":         { "inAudible": [">=", 98], "outAudible": [">=", 98], "inConceal": ["<=", 4], "outConceal": ["<=", 4], "inSilenceMs": ["<=", 500], "outSilenceMs": ["<=", 500], "camFps": [">=", 8], "camFreeze": ["<=", 8] },
+  "loss-30-":         { "inAudible": [">=", 95], "outAudible": [">=", 95], "inConceal": ["<=", 8], "outConceal": ["<=", 8], "inSilenceMs": ["<=", 1000], "outSilenceMs": ["<=", 1000], "camFps": [">=", 5], "camFreeze": ["<=", 15] },
+  "loss-burst-":      { "inAudible": [">=", 97], "outAudible": [">=", 97], "inConceal": ["<=", 8], "outConceal": ["<=", 8], "inSilenceMs": ["<=", 400], "outSilenceMs": ["<=", 400], "camFps": [">=", 8], "camFreeze": ["<=", 8] },
+  "loss-5":           { "inAudible": [">=", 99], "outAudible": [">=", 99], "inConceal": ["<=", 1], "outConceal": ["<=", 1], "camFps": [">=", 14], "camFreeze": ["<=", 2] },
+
+  "1m-4cams":         { "joinMs": ["<=", 3000], "inAudible": [">=", 99], "inConceal": ["<=", 1], "inSilenceMs": ["<=", 300], "camFps": [">=", 10], "camFreeze": ["<=", 5] },
+  "1m-share":         { "joinMs": ["<=", 3000], "inAudible": [">=", 99], "inConceal": ["<=", 1], "inSilenceMs": ["<=", 300], "shareFps": [">=", 8], "shareWidth": [">=", 1280], "shareFreeze": ["<=", 3], "camFps": [">=", 5], "camFreeze": ["<=", 10] },
+  "1m-mobile-4cams":  { "joinMs": ["<=", 4000], "inAudible": [">=", 99], "outAudible": [">=", 99], "inConceal": ["<=", 1], "outConceal": ["<=", 1], "inSilenceMs": ["<=", 300], "outSilenceMs": ["<=", 300], "camFps": [">=", 8], "camFreeze": ["<=", 8] },
+  "1m-mobile-share":  { "joinMs": ["<=", 4000], "inAudible": [">=", 99], "outAudible": [">=", 99], "inConceal": ["<=", 1], "outConceal": ["<=", 1], "inSilenceMs": ["<=", 300], "outSilenceMs": ["<=", 300], "shareFps": [">=", 5], "shareWidth": [">=", 1280], "shareFreeze": ["<=", 5], "camFps": [">=", 3], "camFreeze": ["<=", 15] },
+
+  "300k":             { "joinMs": ["<=", 6000], "inAudible": [">=", 98], "outAudible": [">=", 98], "inConceal": ["<=", 2], "outConceal": ["<=", 2], "inSilenceMs": ["<=", 1000], "outSilenceMs": ["<=", 1000] },
+  "80k":              { "joinMs": ["<=", 12000], "inAudible": [">=", 95], "outAudible": [">=", 95], "inConceal": ["<=", 5], "outConceal": ["<=", 5], "inSilenceMs": ["<=", 2000], "outSilenceMs": ["<=", 2000] },
+  "delay-200-j60":    { "joinMs": ["<=", 5000], "inAudible": [">=", 98], "outAudible": [">=", 98], "inConceal": ["<=", 3], "outConceal": ["<=", 3], "camFps": [">=", 12] },
+  "outage-3s":        { "recoverMs": ["<=", 2000] },
+  "outage-10s":       { "recoverMs": ["<=", 3000] },
+  "outage-40s":       { "recoverMs": ["<=", 5000] },
+  "udp-blocked":      { "joinMs": ["<=", 4000], "inAudible": [">=", 99], "outAudible": [">=", 99], "camFps": [">=", 12] },
+  "udp-cut-midclass": { "recoverMs": ["<=", 5000] },
+  "server-restart":   { "recoverMs": ["<=", 5000] },
+  "browser-killed":   { "recoverMs": ["<=", 6000], "manual": ["<=", 1] },
+  "share-loss-5":     { "inAudible": [">=", 99], "shareFps": [">=", 10], "shareWidth": [">=", 1280], "shareFreeze": ["<=", 3] }
+}

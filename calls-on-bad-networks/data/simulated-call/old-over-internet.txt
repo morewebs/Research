@@ -1,0 +1,24 @@
+[   3.7] host: first page 447 ms, in the call with media 387 ms after pressing enter
+[   8.2] mobile-b: first page 1106 ms, in the call with media 935 ms after pressing enter
+[   8.2] mobile-a: first page 1107 ms, in the call with media 1001 ms after pressing enter
+[  13.4] bad: first page 3159 ms, in the call with media 1543 ms after pressing enter
+[  44.9] steady, all cameras on | host  | made-up sound 0.9% | video fps 14/7/12 | frozen 40.6 s of 23 | sends 21 fps | rtt 17 ms srflx/udp
+[  45.0] steady, all cameras on | mobile-b  | made-up sound 1.3% | video fps 7/14/6 | frozen 45.0 s of 23 | sends 21 fps | rtt 89 ms srflx/udp
+[  45.0] steady, all cameras on | mobile-a   | made-up sound 1.2% | video fps 6/12/14 | frozen 37.4 s of 23 | sends 21 fps | rtt 75 ms prflx/udp
+[  45.0] steady, all cameras on | bad  | made-up sound 34.7% | video fps 0/0/0 | frozen 31.0 s of 23 | sends 19 fps | rtt 717 ms srflx/udp
+[  58.1] mobile-a changes network (1 s without any): sound back after 12139 ms
+[  65.4]    host hears that person again after -1 ms (-1 = never interrupted for the host overall)
+[  85.9] bad-line person refreshes: sound back after 14483 ms, mic on
+[  86.0] browser crash: gone from the host's screen after 68 ms
+[ 112.5] bad line fully dead for 10 s: sound back 13362 ms after the line returned
+[ 136.0] cameras off, voice only | host  | made-up sound 0.9% | video fps 0/0/0/0/0 | frozen 0.0 s of 14 | sends 0 fps | rtt 18 ms srflx/udp
+[ 136.0] cameras off, voice only | mobile-a   | made-up sound 1.2% | video fps 0/0/0/0 | frozen 0.0 s of 14 | sends 0 fps | rtt 66 ms prflx/udp
+[ 136.0] cameras off, voice only | bad  | made-up sound 3.6% | video fps 0/0/0 | frozen 0.0 s of 14 | sends 0 fps | rtt 162 ms prflx/udp
+[ 136.0] staying in the call until minute 17
+[1049.6] last 60 s of the long call | host  | made-up sound 0.7% | video fps 0/0/0/0/0/0 | frozen 0.0 s of 60 | sends 0 fps | rtt 19 ms srflx/udp
+[1049.6] last 60 s of the long call | mobile-a   | made-up sound 1.1% | video fps 0/0/0/0/0 | frozen 0.0 s of 60 | sends 0 fps | rtt 82 ms prflx/udp
+[1049.6] last 60 s of the long call | bad  | made-up sound 3.3% | video fps 0/0/0/0 | frozen 0.0 s of 60 | sends 0 fps | rtt 158 ms prflx/udp
+[1050.1] host: connection dropped after 17 min: back in the call after 460 ms, login refused 0 times
+[1050.5] mobile-a: connection dropped after 17 min: back in the call after 856 ms, login refused 0 times
+[1051.3] bad: connection dropped after 17 min: back in the call after 1636 ms, login refused 0 times
+[1053.2] done

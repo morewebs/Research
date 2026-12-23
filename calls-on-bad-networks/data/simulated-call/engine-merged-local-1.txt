@@ -1,0 +1,12 @@
+[   3.8] host: first page 293 ms, in the call with media 329 ms after pressing enter
+[   9.3] mobile-a: first page 1403 ms, in the call with media 643 ms after pressing enter
+[  10.7] mobile-b: first page 2510 ms, in the call with media 1136 ms after pressing enter
+[  23.6] bad: first page 7398 ms, in the call with media 3485 ms after pressing enter
+[  56.7] steady, all cameras on | host  | made-up sound 0.0% | video fps 11/20/20 | frozen 11.2 s of 25 | sends 35 fps | rtt 9 ms host/udp
+[  56.7] steady, all cameras on | mobile-a   | made-up sound 0.0% | video fps 11/20/20 | frozen 10.5 s of 25 | sends 35 fps | rtt 70 ms host/udp
+[  56.7] steady, all cameras on | mobile-b  | made-up sound 0.1% | video fps 12/20/20 | frozen 10.3 s of 25 | sends 35 fps | rtt 74 ms host/udp
+[  56.7] steady, all cameras on | bad  | made-up sound 0.3% | video fps 11/18/13 | frozen 2.8 s of 25 | sends 28 fps | rtt 181 ms host/udp
+[  60.7] mobile-a changes network (1 s without any): sound back after 3240 ms
+[  77.0]    host hears that person again after -1 ms (-1 = never interrupted for the host overall)
+[ 110.6] STOPPED page.reload: Timeout 30000ms exceeded. Call log:   - waiting for navigation until "domcontentloaded"
+[ 110.7] done

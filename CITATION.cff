@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use or refer to this work, please cite it as below."
+title: "moreweb Research"
+abstract: "Measurements, experiments and what they taught us. Each subject states what is proven, what is not, and how to repeat it."
+authors:
+  - name: "moreweb"
+url: "https://github.com/morewebs/Research"
+repository-code: "https://github.com/morewebs/Research"
+license: MIT

@@ -1,0 +1,116 @@
+[
+ {
+  "case": "none",
+  "rttMs": 1,
+  "rttSpreadMs": 2,
+  "echoLost": 0,
+  "upKbps": 3351,
+  "upLossPct": 0,
+  "downKbps": 3005,
+  "downLossPct": 0,
+  "tcpUpKbps": 737885,
+  "tcpDownKbps": 1101382
+ },
+ {
+  "case": "delay 100 ms each way",
+  "rttMs": 202,
+  "rttSpreadMs": 4,
+  "echoLost": 0,
+  "upKbps": 2836,
+  "upLossPct": 0,
+  "downKbps": 3228,
+  "downLossPct": 0,
+  "tcpUpKbps": 19552,
+  "tcpDownKbps": 19456
+ },
+ {
+  "case": "delay 200 +/- 60 ms",
+  "rttMs": 387,
+  "rttSpreadMs": 151,
+  "echoLost": 0,
+  "upKbps": 2993,
+  "upLossPct": 0,
+  "downKbps": 3027,
+  "downLossPct": 0,
+  "tcpUpKbps": 8962,
+  "tcpDownKbps": 9814
+ },
+ {
+  "case": "1 Mbit/s",
+  "rttMs": 4,
+  "rttSpreadMs": 2,
+  "echoLost": 0,
+  "upKbps": 1001,
+  "upLossPct": 64.4,
+  "downKbps": 1001,
+  "downLossPct": 65,
+  "tcpUpKbps": 999,
+  "tcpDownKbps": 1003
+ },
+ {
+  "case": "300 kbit/s",
+  "rttMs": 9,
+  "rttSpreadMs": 1,
+  "echoLost": 0,
+  "upKbps": 302,
+  "upLossPct": 88.6,
+  "downKbps": 327,
+  "downLossPct": 89.4,
+  "tcpUpKbps": 296,
+  "tcpDownKbps": 298
+ },
+ {
+  "case": "80 kbit/s",
+  "rttMs": 29,
+  "rttSpreadMs": 2,
+  "echoLost": 0,
+  "upKbps": 82,
+  "upLossPct": 97.1,
+  "downKbps": 83,
+  "downLossPct": 97.2,
+  "tcpUpKbps": 78,
+  "tcpDownKbps": 84
+ },
+ {
+  "case": "10% loss",
+  "rttMs": 1,
+  "rttSpreadMs": 1,
+  "echoLost": 22,
+  "upKbps": 2634,
+  "upLossPct": 10.6,
+  "downKbps": 2816,
+  "downLossPct": 9.7,
+  "tcpUpKbps": 6634,
+  "tcpDownKbps": 6772
+ },
+ {
+  "case": "30% loss",
+  "rttMs": 1,
+  "rttSpreadMs": 0,
+  "echoLost": 56,
+  "upKbps": 2137,
+  "upLossPct": 30.5,
+  "downKbps": 2177,
+  "downLossPct": 33.7,
+  "tcpUpKbps": 669,
+  "tcpDownKbps": 323
+ },
+ {
+  "case": "200 ms bursts every 2 s",
+  "rttMs": 1,
+  "rttSpreadMs": 0,
+  "echoLost": 12,
+  "upKbps": 2729,
+  "upLossPct": 10.1,
+  "downKbps": 3163,
+  "downLossPct": 5.2,
+  "tcpUpKbps": 1044196,
+  "tcpDownKbps": 949465
+ },
+ {
+  "case": "UDP blocked",
+  "udpBlocked": true,
+  "tcpUpKbps": 1153004,
+  "tcpDownKbps": 848158
+ }
+]

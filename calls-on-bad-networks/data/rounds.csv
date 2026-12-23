@@ -1,0 +1,60 @@
+round,condition,scenario,pass,heard_in_pct,heard_out_pct,concealed_in_pct,concealed_out_pct,longest_silence_in_ms,longest_silence_out_ms,camera_fps,camera_width,camera_frozen_pct,ice_restarts
+ab-new-calm,no fault,clean,yes,100,100,0,0,0,0,19.5,640,0,2
+ab-new-freeze1,server frozen 0.5 s every 5 s,clean,yes,99.9,100,0.2,0.1,21,0,19.2,640,0,8
+ab-new-freeze2,server frozen 0.5 s every 5 s,clean,yes,99.9,99.6,0.2,0.8,22,101,19.2,640,0,6
+ab-new-freeze3,server frozen 0.5 s every 5 s,clean,no,67.7,66.1,12.2,13.3,3108,2506,11.8,640,26.1,17
+ab-old-calm,no fault,clean,yes,100,100,0,0,0,0,19.5,640,0,0
+ab-old-freeze1,server frozen 0.5 s every 5 s,clean,no,100,100,1.4,1.2,0,0,17.2,640,9.8,0
+ab-old-freeze2,server frozen 0.5 s every 5 s,clean,no,99.9,100,0.9,0.7,22,0,16.3,640,13.3,0
+ab-old-freeze3,server frozen 0.5 s every 5 s,clean,no,100,99.9,2.2,2,0,16,19.6,640,0,0
+h2,repeat,clean,no,88.4,87.7,7.6,8.8,1557,1828,16.5,640,0,13
+h4,repeat,clean,no,,,,,,,,,,0
+k1,repeat,clean,no,65.1,67.3,10.9,14.5,2906,1760,0.5,160,95.8,34
+k2,repeat,clean,no,19.3,27.6,20.9,31.1,5361,2349,2.2,640,38,34
+lp-1,"repeats, later builds",1m-mobile-4cams,no,99.9,100,2.2,0.5,28,0,12.3,640,0,0
+lp-1,"repeats, later builds",loss-5,yes,99.8,100,0.8,0.5,62,0,19.2,640,0,0
+lp-2,"repeats, later builds",1m-mobile-4cams,no,100,100,1.1,0.3,0,0,12.9,160,0,0
+lp-2,"repeats, later builds",loss-5,yes,100,100,0,0.1,0,0,19.4,640,0,0
+lp-3,"repeats, later builds",1m-mobile-4cams,no,0,0,100,100,30056,30056,0,0,100,26
+lp-3,"repeats, later builds",loss-5,no,54.3,47.2,16.1,13.1,3671,3255,5.1,640,65.5,26
+lp-4,"repeats, later builds",1m-mobile-4cams,no,45.1,32.4,39.2,37.7,1646,9315,0.9,160,84.1,59
+lp-4,"repeats, later builds",loss-5,no,94.2,96.8,0,2,1764,959,19.4,640,0,59
+lp-5,"repeats, later builds",1m-mobile-4cams,yes,100,100,0.9,0,0,0,12,160,0,0
+lp-5,"repeats, later builds",loss-5,yes,99.9,100,0,0.1,19,0,19.4,640,0,0
+lp-6,"repeats, later builds",1m-mobile-4cams,no,9.1,34.2,11.2,22.9,27517,6882,0,0,100,57
+lp-7,"repeats, later builds",1m-mobile-4cams,no,98.6,98.2,3.4,2.1,378,521,11.3,160,0,5
+lp-7,"repeats, later builds",loss-5,yes,100,100,0.1,0.1,0,0,19.4,640,0,5
+lp-8,"repeats, later builds",1m-mobile-4cams,yes,100,100,0.8,0,0,0,14.1,160,0,0
+lp-8,"repeats, later builds",loss-5,yes,100,100,0,0.1,0,0,19.5,640,0,0
+q-new1,"repeat, probe running",clean,no,88.9,87.9,8.3,10.1,1461,1748,17.1,640,0,10
+q-old2,"repeat, probe running",clean,no,100,100,0,0,0,0,18,640,3.4,0
+r-new1,packets held 0.8-2.5 s,clean,no,62.2,63.2,13.2,12.9,3720,3803,8.8,160,33.3,11
+r-old1,packets held 0.8-2.5 s,clean,no,99.6,99.6,7,7,98,107,18.6,640,0,0
+rep-1,three repeats of the merged engine,loss-20-down,yes,100,100,0,0,0,0,19,640,0,
+rep-1,three repeats of the merged engine,1m-mobile-4cams,no,100,100,1.4,0,0,0,14.4,160,0,
+rep-1,three repeats of the merged engine,loss-5,no,100,100,1,0.6,0,0,17.9,640,10.6,
+rep-2,three repeats of the merged engine,loss-20-down,yes,100,100,0.1,0,0,0,18.6,640,0,
+rep-2,three repeats of the merged engine,1m-mobile-4cams,no,75.9,70.9,11.1,9,2360,6563,4.6,160,39.7,
+rep-2,three repeats of the merged engine,loss-5,no,62.4,47.6,21.9,14.3,2880,6641,4.1,640,54.3,
+rep-3,three repeats of the merged engine,loss-20-down,yes,100,100,0.1,0,0,0,19,640,0,
+rep-3,three repeats of the merged engine,1m-mobile-4cams,no,99.9,100,1.5,0.1,20,0,13.5,640,0,
+rep-3,three repeats of the merged engine,loss-5,yes,100,100,0,0.1,0,0,19.4,640,0,
+s-new1,packets held 0.8-2.5 s,clean,no,69.4,72.9,7.5,8.7,4224,2725,11,640,0,6
+s-new2,packets held 0.8-2.5 s,clean,no,99.8,99.7,1.4,1.6,72,62,13.3,640,18.4,3
+s-new3,packets held 0.8-2.5 s,clean,no,57.8,56.3,14.6,12.6,4147,3723,2.5,640,80.2,3
+s-new4,packets held 0.8-2.5 s,clean,no,99.2,99.3,2.4,2.6,200,161,11.4,640,34.2,5
+s-new5,packets held 0.8-2.5 s,clean,no,48.5,45.1,20.3,22.2,2750,2382,0,0,100,7
+st-1,"repeats, next build",1m-mobile-4cams,no,99.9,100,1.4,0.1,20,0,13.9,160,0,0
+st-1,"repeats, next build",loss-5,yes,100,100,0.1,0.2,0,0,19,640,0,0
+st-2,"repeats, next build",1m-mobile-4cams,no,100,100,1.3,0,0,0,13.4,160,0,0
+st-2,"repeats, next build",loss-5,yes,100,100,0,0.2,0,0,19.2,640,0,0
+st-3,"repeats, next build",1m-mobile-4cams,yes,99.9,100,0.9,0,20,0,13.5,640,0,0
+st-3,"repeats, next build",loss-5,yes,100,100,0,0.1,0,0,19.5,640,0,0
+st-4,"repeats, next build",1m-mobile-4cams,no,99.9,99.8,0.9,1.1,17,41,11.6,160,0,2
+st-4,"repeats, next build",loss-5,yes,100,100,0.1,0,0,0,19.5,640,0,2
+st-5,"repeats, next build",1m-mobile-4cams,no,100,100,1.4,0.1,0,0,11.2,640,3.3,0
+st-5,"repeats, next build",loss-5,yes,100,100,0,0.1,0,0,19.2,640,0,0
+t-new1,"packets held 0.8-2.5 s, quiet rounds only",clean,no,97,97,3,2.9,440,434,5.8,640,63.9,6
+t-new2,"packets held 0.8-2.5 s, quiet rounds only",clean,no,92.6,92.3,4.5,4.4,1640,1701,15.4,640,5,6
+t-old1,"packets held 0.8-2.5 s, quiet rounds only",clean,no,94,94.5,7.6,8.3,1673,1576,17.7,640,4.9,0
+t-old2,"packets held 0.8-2.5 s, quiet rounds only",clean,no,94,94,7.5,7,1639,1642,17.5,640,5,0

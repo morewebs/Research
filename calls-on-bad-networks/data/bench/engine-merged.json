@@ -1,0 +1,2805 @@
+{
+ "name": "engine-merged",
+ "mode": "full",
+ "when": "2026-12-23T08:31:51.956Z",
+ "results": [
+  {
+   "id": "switch-silent-rtt50",
+   "metrics": {
+    "joinMs": 579,
+    "joinHeardMs": 610,
+    "manual": 0,
+    "soundBackMedianMs": 878,
+    "soundBackWorstMs": 1066,
+    "soundBackBestMs": 786,
+    "hearAgainMedianMs": 878,
+    "heardAgainMedianMs": 860,
+    "reps": 10,
+    "othersAudible": 99.9,
+    "othersSilenceMs": 21
+   },
+   "notes": [],
+   "switches": [
+    {
+     "rep": 0,
+     "who": "S1",
+     "hearMs": 661,
+     "heardMs": 812,
+     "ms": 812,
+     "manual": false
+    },
+    {
+     "rep": 0,
+     "who": "S2",
+     "hearMs": 705,
+     "heardMs": 832,
+     "ms": 832,
+     "manual": false
+    },
+    {
+     "rep": 1,
+     "who": "S1",
+     "hearMs": 880,
+     "heardMs": 851,
+     "ms": 880,
+     "manual": false
+    },
+    {
+     "rep": 1,
+     "who": "S2",
+     "hearMs": 786,
+     "heardMs": 786,
+     "ms": 786,
+     "manual": false
+    },
+    {
+     "rep": 2,
+     "who": "S1",
+     "hearMs": 868,
+     "heardMs": 860,
+     "ms": 868,
+     "manual": false
+    },
+    {
+     "rep": 2,
+     "who": "S2",
+     "hearMs": 875,
+     "heardMs": 860,
+     "ms": 875,
+     "manual": false
+    },
+    {
+     "rep": 3,
+     "who": "S1",
+     "hearMs": 935,
+     "heardMs": 926,
+     "ms": 935,
+     "manual": false
+    },
+    {
+     "rep": 3,
+     "who": "S2",
+     "hearMs": 901,
+     "heardMs": 901,
+     "ms": 901,
+     "manual": false
+    },
+    {
+     "rep": 4,
+     "who": "S1",
+     "hearMs": 961,
+     "heardMs": 952,
+     "ms": 961,
+     "manual": false
+    },
+    {
+     "rep": 4,
+     "who": "S2",
+     "hearMs": 1066,
+     "heardMs": 1051,
+     "ms": 1066,
+     "manual": false
+    }
+   ],
+   "path": "udp-sfu 5089 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 99.9,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 21,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "soundBackMedianMs",
+     "value": 878,
+     "op": "<=",
+     "limit": 1000,
+     "pass": true
+    },
+    {
+     "metric": "soundBackWorstMs",
+     "value": 1066,
+     "op": "<=",
+     "limit": 1000,
+     "pass": false
+    }
+   ],
+   "pass": false
+  },
+  {
+   "id": "switch-silent-rtt150",
+   "metrics": {
+    "joinMs": 1138,
+    "joinHeardMs": 1215,
+    "manual": 0,
+    "soundBackMedianMs": 980,
+    "soundBackWorstMs": 1057,
+    "soundBackBestMs": 707,
+    "hearAgainMedianMs": 980,
+    "heardAgainMedianMs": 980,
+    "reps": 10,
+    "othersAudible": 100,
+    "othersSilenceMs": 0
+   },
+   "notes": [],
+   "switches": [
+    {
+     "rep": 0,
+     "who": "S1",
+     "hearMs": 707,
+     "heardMs": 707,
+     "ms": 707,
+     "manual": false
+    },
+    {
+     "rep": 0,
+     "who": "S2",
+     "hearMs": 765,
+     "heardMs": 765,
+     "ms": 765,
+     "manual": false
+    },
+    {
+     "rep": 1,
+     "who": "S1",
+     "hearMs": 1019,
+     "heardMs": 1019,
+     "ms": 1019,
+     "manual": false
+    },
+    {
+     "rep": 1,
+     "who": "S2",
+     "hearMs": 997,
+     "heardMs": 997,
+     "ms": 997,
+     "manual": false
+    },
+    {
+     "rep": 2,
+     "who": "S1",
+     "hearMs": 962,
+     "heardMs": 962,
+     "ms": 962,
+     "manual": false
+    },
+    {
+     "rep": 2,
+     "who": "S2",
+     "hearMs": 1020,
+     "heardMs": 1020,
+     "ms": 1020,
+     "manual": false
+    },
+    {
+     "rep": 3,
+     "who": "S1",
+     "hearMs": 879,
+     "heardMs": 879,
+     "ms": 879,
+     "manual": false
+    },
+    {
+     "rep": 3,
+     "who": "S2",
+     "hearMs": 1057,
+     "heardMs": 1057,
+     "ms": 1057,
+     "manual": false
+    },
+    {
+     "rep": 4,
+     "who": "S1",
+     "hearMs": 877,
+     "heardMs": 877,
+     "ms": 877,
+     "manual": false
+    },
+    {
+     "rep": 4,
+     "who": "S2",
+     "hearMs": 1054,
+     "heardMs": 1054,
+     "ms": 1054,
+     "manual": false
+    }
+   ],
+   "path": "udp-sfu 5222 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "soundBackMedianMs",
+     "value": 980,
+     "op": "<=",
+     "limit": 1000,
+     "pass": true
+    },
+    {
+     "metric": "soundBackWorstMs",
+     "value": 1057,
+     "op": "<=",
+     "limit": 1000,
+     "pass": false
+    }
+   ],
+   "pass": false
+  },
+  {
+   "id": "switch-events-rtt50",
+   "metrics": {
+    "joinMs": 434,
+    "joinHeardMs": 483,
+    "manual": 0,
+    "soundBackMedianMs": 0,
+    "soundBackWorstMs": 682,
+    "soundBackBestMs": 0,
+    "hearAgainMedianMs": 0,
+    "heardAgainMedianMs": 0,
+    "reps": 10,
+    "othersAudible": 100,
+    "othersSilenceMs": 0
+   },
+   "notes": [],
+   "switches": [
+    {
+     "rep": 0,
+     "who": "S1",
+     "hearMs": 0,
+     "heardMs": 0,
+     "ms": 0,
+     "manual": false
+    },
+    {
+     "rep": 0,
+     "who": "S2",
+     "hearMs": 0,
+     "heardMs": 0,
+     "ms": 0,
+     "manual": false
+    },
+    {
+     "rep": 1,
+     "who": "S1",
+     "hearMs": 0,
+     "heardMs": 0,
+     "ms": 0,
+     "manual": false
+    },
+    {
+     "rep": 1,
+     "who": "S2",
+     "hearMs": 0,
+     "heardMs": 0,
+     "ms": 0,
+     "manual": false
+    },
+    {
+     "rep": 2,
+     "who": "S1",
+     "hearMs": 0,
+     "heardMs": 0,
+     "ms": 0,
+     "manual": false
+    },
+    {
+     "rep": 2,
+     "who": "S2",
+     "hearMs": 0,
+     "heardMs": 0,
+     "ms": 0,
+     "manual": false
+    },
+    {
+     "rep": 3,
+     "who": "S1",
+     "hearMs": 0,
+     "heardMs": 0,
+     "ms": 0,
+     "manual": false
+    },
+    {
+     "rep": 3,
+     "who": "S2",
+     "hearMs": 682,
+     "heardMs": 656,
+     "ms": 682,
+     "manual": false
+    },
+    {
+     "rep": 4,
+     "who": "S1",
+     "hearMs": 645,
+     "heardMs": 633,
+     "ms": 645,
+     "manual": false
+    },
+    {
+     "rep": 4,
+     "who": "S2",
+     "hearMs": 679,
+     "heardMs": 633,
+     "ms": 679,
+     "manual": false
+    }
+   ],
+   "path": "udp-sfu 4579 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "soundBackMedianMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 1000,
+     "pass": true
+    },
+    {
+     "metric": "soundBackWorstMs",
+     "value": 682,
+     "op": "<=",
+     "limit": 1000,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "switch-events-rtt150",
+   "metrics": {
+    "joinMs": 1155,
+    "joinHeardMs": 1228,
+    "manual": 0,
+    "soundBackMedianMs": 634,
+    "soundBackWorstMs": 1778,
+    "soundBackBestMs": 0,
+    "hearAgainMedianMs": 622,
+    "heardAgainMedianMs": 634,
+    "reps": 10,
+    "othersAudible": 100,
+    "othersSilenceMs": 0
+   },
+   "notes": [],
+   "switches": [
+    {
+     "rep": 0,
+     "who": "S1",
+     "hearMs": 281,
+     "heardMs": 0,
+     "ms": 281,
+     "manual": false
+    },
+    {
+     "rep": 0,
+     "who": "S2",
+     "hearMs": 0,
+     "heardMs": 375,
+     "ms": 375,
+     "manual": false
+    },
+    {
+     "rep": 1,
+     "who": "S1",
+     "hearMs": 708,
+     "heardMs": 708,
+     "ms": 708,
+     "manual": false
+    },
+    {
+     "rep": 1,
+     "who": "S2",
+     "hearMs": 1778,
+     "heardMs": 1778,
+     "ms": 1778,
+     "manual": false
+    },
+    {
+     "rep": 2,
+     "who": "S1",
+     "hearMs": 563,
+     "heardMs": 617,
+     "ms": 617,
+     "manual": false
+    },
+    {
+     "rep": 2,
+     "who": "S2",
+     "hearMs": 593,
+     "heardMs": 593,
+     "ms": 593,
+     "manual": false
+    },
+    {
+     "rep": 3,
+     "who": "S1",
+     "hearMs": 650,
+     "heardMs": 650,
+     "ms": 650,
+     "manual": false
+    },
+    {
+     "rep": 3,
+     "who": "S2",
+     "hearMs": 840,
+     "heardMs": 840,
+     "ms": 840,
+     "manual": false
+    },
+    {
+     "rep": 4,
+     "who": "S1",
+     "hearMs": 0,
+     "heardMs": 0,
+     "ms": 0,
+     "manual": false
+    },
+    {
+     "rep": 4,
+     "who": "S2",
+     "hearMs": 783,
+     "heardMs": 783,
+     "ms": 783,
+     "manual": false
+    }
+   ],
+   "path": "udp-sfu 5108 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "soundBackMedianMs",
+     "value": 634,
+     "op": "<=",
+     "limit": 1000,
+     "pass": true
+    },
+    {
+     "metric": "soundBackWorstMs",
+     "value": 1778,
+     "op": "<=",
+     "limit": 1000,
+     "pass": false
+    }
+   ],
+   "pass": false
+  },
+  {
+   "id": "loss-10-down",
+   "metrics": {
+    "joinMs": 357,
+    "joinHeardMs": 379,
+    "inAudible": 100,
+    "inSilenceMs": 0,
+    "inConceal": 0,
+    "outAudible": 100,
+    "outSilenceMs": 0,
+    "outConceal": 0,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0,
+    "camFps": 19.3,
+    "camWidth": 640,
+    "camHeight": 360,
+    "camFreeze": 0,
+    "sendKbps": 600,
+    "sendWidth": 640,
+    "sendFps": 20,
+    "sendLimit": "none",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 5565 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "outAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "inConceal",
+     "value": 0,
+     "op": "<=",
+     "limit": 2,
+     "pass": true
+    },
+    {
+     "metric": "outConceal",
+     "value": 0,
+     "op": "<=",
+     "limit": 2,
+     "pass": true
+    },
+    {
+     "metric": "inSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 300,
+     "pass": true
+    },
+    {
+     "metric": "outSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 300,
+     "pass": true
+    },
+    {
+     "metric": "camFps",
+     "value": 19.3,
+     "op": ">=",
+     "limit": 12,
+     "pass": true
+    },
+    {
+     "metric": "camFreeze",
+     "value": 0,
+     "op": "<=",
+     "limit": 3,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "loss-20-down",
+   "metrics": {
+    "joinMs": 1752,
+    "joinHeardMs": 1767,
+    "inAudible": 86.8,
+    "inSilenceMs": 2080,
+    "inConceal": 13.1,
+    "outAudible": 100,
+    "outSilenceMs": 0,
+    "outConceal": 0,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0,
+    "camFps": 15,
+    "camWidth": 640,
+    "camHeight": 360,
+    "camFreeze": 11.5,
+    "sendKbps": 600,
+    "sendWidth": 640,
+    "sendFps": 20,
+    "sendLimit": "none",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "tcp-turn 3092 KiB, udp-sfu 2875 KiB, udp-turn 24 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 86.8,
+     "op": ">=",
+     "limit": 98,
+     "pass": false
+    },
+    {
+     "metric": "outAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 98,
+     "pass": true
+    },
+    {
+     "metric": "inConceal",
+     "value": 13.1,
+     "op": "<=",
+     "limit": 4,
+     "pass": false
+    },
+    {
+     "metric": "outConceal",
+     "value": 0,
+     "op": "<=",
+     "limit": 4,
+     "pass": true
+    },
+    {
+     "metric": "inSilenceMs",
+     "value": 2080,
+     "op": "<=",
+     "limit": 500,
+     "pass": false
+    },
+    {
+     "metric": "outSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "camFps",
+     "value": 15,
+     "op": ">=",
+     "limit": 8,
+     "pass": true
+    },
+    {
+     "metric": "camFreeze",
+     "value": 11.5,
+     "op": "<=",
+     "limit": 8,
+     "pass": false
+    }
+   ],
+   "pass": false
+  },
+  {
+   "id": "loss-30-down",
+   "metrics": {
+    "joinMs": 580,
+    "joinHeardMs": 517,
+    "inAudible": 100,
+    "inSilenceMs": 0,
+    "inConceal": 0.4,
+    "outAudible": 100,
+    "outSilenceMs": 0,
+    "outConceal": 0,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0,
+    "camFps": 18.2,
+    "camWidth": 640,
+    "camHeight": 360,
+    "camFreeze": 0,
+    "sendKbps": 600,
+    "sendWidth": 640,
+    "sendFps": 19,
+    "sendLimit": "none",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 5471 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 95,
+     "pass": true
+    },
+    {
+     "metric": "outAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 95,
+     "pass": true
+    },
+    {
+     "metric": "inConceal",
+     "value": 0.4,
+     "op": "<=",
+     "limit": 8,
+     "pass": true
+    },
+    {
+     "metric": "outConceal",
+     "value": 0,
+     "op": "<=",
+     "limit": 8,
+     "pass": true
+    },
+    {
+     "metric": "inSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 1000,
+     "pass": true
+    },
+    {
+     "metric": "outSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 1000,
+     "pass": true
+    },
+    {
+     "metric": "camFps",
+     "value": 18.2,
+     "op": ">=",
+     "limit": 5,
+     "pass": true
+    },
+    {
+     "metric": "camFreeze",
+     "value": 0,
+     "op": "<=",
+     "limit": 15,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "loss-burst-down",
+   "metrics": {
+    "joinMs": 186,
+    "joinHeardMs": 224,
+    "inAudible": 100,
+    "inSilenceMs": 0,
+    "inConceal": 0.4,
+    "outAudible": 100,
+    "outSilenceMs": 0,
+    "outConceal": 0,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0,
+    "camFps": 19,
+    "camWidth": 640,
+    "camHeight": 360,
+    "camFreeze": 0,
+    "sendKbps": 600,
+    "sendWidth": 640,
+    "sendFps": 20,
+    "sendLimit": "none",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 5729 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 97,
+     "pass": true
+    },
+    {
+     "metric": "outAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 97,
+     "pass": true
+    },
+    {
+     "metric": "inConceal",
+     "value": 0.4,
+     "op": "<=",
+     "limit": 8,
+     "pass": true
+    },
+    {
+     "metric": "outConceal",
+     "value": 0,
+     "op": "<=",
+     "limit": 8,
+     "pass": true
+    },
+    {
+     "metric": "inSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 400,
+     "pass": true
+    },
+    {
+     "metric": "outSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 400,
+     "pass": true
+    },
+    {
+     "metric": "camFps",
+     "value": 19,
+     "op": ">=",
+     "limit": 8,
+     "pass": true
+    },
+    {
+     "metric": "camFreeze",
+     "value": 0,
+     "op": "<=",
+     "limit": 8,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "loss-10-up",
+   "metrics": {
+    "joinMs": 524,
+    "joinHeardMs": 390,
+    "inAudible": 100,
+    "inSilenceMs": 0,
+    "inConceal": 0,
+    "outAudible": 100,
+    "outSilenceMs": 0,
+    "outConceal": 0.4,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0,
+    "camFps": 19,
+    "camWidth": 640,
+    "camHeight": 360,
+    "camFreeze": 0,
+    "sendKbps": 600,
+    "sendWidth": 640,
+    "sendFps": 19,
+    "sendLimit": "none",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 6396 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "outAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "inConceal",
+     "value": 0,
+     "op": "<=",
+     "limit": 2,
+     "pass": true
+    },
+    {
+     "metric": "outConceal",
+     "value": 0.4,
+     "op": "<=",
+     "limit": 2,
+     "pass": true
+    },
+    {
+     "metric": "inSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 300,
+     "pass": true
+    },
+    {
+     "metric": "outSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 300,
+     "pass": true
+    },
+    {
+     "metric": "camFps",
+     "value": 19,
+     "op": ">=",
+     "limit": 12,
+     "pass": true
+    },
+    {
+     "metric": "camFreeze",
+     "value": 0,
+     "op": "<=",
+     "limit": 3,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "loss-20-up",
+   "metrics": {
+    "joinMs": 874,
+    "joinHeardMs": 392,
+    "inAudible": 100,
+    "inSilenceMs": 0,
+    "inConceal": 0,
+    "outAudible": 99.9,
+    "outSilenceMs": 19,
+    "outConceal": 1.1,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0,
+    "camFps": 19.5,
+    "camWidth": 640,
+    "camHeight": 360,
+    "camFreeze": 0,
+    "sendKbps": 309,
+    "sendWidth": 640,
+    "sendFps": 19,
+    "sendLimit": "none",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 5373 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 98,
+     "pass": true
+    },
+    {
+     "metric": "outAudible",
+     "value": 99.9,
+     "op": ">=",
+     "limit": 98,
+     "pass": true
+    },
+    {
+     "metric": "inConceal",
+     "value": 0,
+     "op": "<=",
+     "limit": 4,
+     "pass": true
+    },
+    {
+     "metric": "outConceal",
+     "value": 1.1,
+     "op": "<=",
+     "limit": 4,
+     "pass": true
+    },
+    {
+     "metric": "inSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "outSilenceMs",
+     "value": 19,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "camFps",
+     "value": 19.5,
+     "op": ">=",
+     "limit": 8,
+     "pass": true
+    },
+    {
+     "metric": "camFreeze",
+     "value": 0,
+     "op": "<=",
+     "limit": 8,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "loss-30-up",
+   "metrics": {
+    "joinMs": 900,
+    "joinHeardMs": 490,
+    "inAudible": 100,
+    "inSilenceMs": 0,
+    "inConceal": 0,
+    "outAudible": 100,
+    "outSilenceMs": 0,
+    "outConceal": 3.6,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0,
+    "camFps": 14.2,
+    "camWidth": 160,
+    "camHeight": 90,
+    "camFreeze": 0,
+    "sendKbps": 120,
+    "sendWidth": 160,
+    "sendFps": 15,
+    "sendLimit": "bandwidth",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 3921 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 95,
+     "pass": true
+    },
+    {
+     "metric": "outAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 95,
+     "pass": true
+    },
+    {
+     "metric": "inConceal",
+     "value": 0,
+     "op": "<=",
+     "limit": 8,
+     "pass": true
+    },
+    {
+     "metric": "outConceal",
+     "value": 3.6,
+     "op": "<=",
+     "limit": 8,
+     "pass": true
+    },
+    {
+     "metric": "inSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 1000,
+     "pass": true
+    },
+    {
+     "metric": "outSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 1000,
+     "pass": true
+    },
+    {
+     "metric": "camFps",
+     "value": 14.2,
+     "op": ">=",
+     "limit": 5,
+     "pass": true
+    },
+    {
+     "metric": "camFreeze",
+     "value": 0,
+     "op": "<=",
+     "limit": 15,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "loss-burst-up",
+   "metrics": {
+    "joinMs": 187,
+    "joinHeardMs": 215,
+    "inAudible": 100,
+    "inSilenceMs": 0,
+    "inConceal": 0.3,
+    "outAudible": 99.6,
+    "outSilenceMs": 121,
+    "outConceal": 7.6,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0,
+    "camFps": 19.2,
+    "camWidth": 640,
+    "camHeight": 360,
+    "camFreeze": 0,
+    "sendKbps": 566,
+    "sendWidth": 640,
+    "sendFps": 19,
+    "sendLimit": "none",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 4692 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 97,
+     "pass": true
+    },
+    {
+     "metric": "outAudible",
+     "value": 99.6,
+     "op": ">=",
+     "limit": 97,
+     "pass": true
+    },
+    {
+     "metric": "inConceal",
+     "value": 0.3,
+     "op": "<=",
+     "limit": 8,
+     "pass": true
+    },
+    {
+     "metric": "outConceal",
+     "value": 7.6,
+     "op": "<=",
+     "limit": 8,
+     "pass": true
+    },
+    {
+     "metric": "inSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 400,
+     "pass": true
+    },
+    {
+     "metric": "outSilenceMs",
+     "value": 121,
+     "op": "<=",
+     "limit": 400,
+     "pass": true
+    },
+    {
+     "metric": "camFps",
+     "value": 19.2,
+     "op": ">=",
+     "limit": 8,
+     "pass": true
+    },
+    {
+     "metric": "camFreeze",
+     "value": 0,
+     "op": "<=",
+     "limit": 8,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "1m-4cams",
+   "metrics": {
+    "joinMs": 415,
+    "joinHeardMs": 391,
+    "inAudible": 100,
+    "inSilenceMs": 0,
+    "inConceal": 0,
+    "outAudible": 100,
+    "outSilenceMs": 0,
+    "outConceal": 0,
+    "othersAudible": 99.9,
+    "othersSilenceMs": 20,
+    "othersConceal": 0,
+    "camFps": 19.7,
+    "camWidth": 640,
+    "camHeight": 360,
+    "camFreeze": 0,
+    "sendKbps": 600,
+    "sendWidth": 640,
+    "sendFps": 20,
+    "sendLimit": "none",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 6145 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 99.9,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 20,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "joinMs",
+     "value": 415,
+     "op": "<=",
+     "limit": 3000,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "inConceal",
+     "value": 0,
+     "op": "<=",
+     "limit": 1,
+     "pass": true
+    },
+    {
+     "metric": "inSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 300,
+     "pass": true
+    },
+    {
+     "metric": "camFps",
+     "value": 19.7,
+     "op": ">=",
+     "limit": 10,
+     "pass": true
+    },
+    {
+     "metric": "camFreeze",
+     "value": 0,
+     "op": "<=",
+     "limit": 5,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "1m-share",
+   "metrics": {
+    "joinMs": 453,
+    "joinHeardMs": 436,
+    "inAudible": 99.3,
+    "inSilenceMs": 201,
+    "inConceal": 2,
+    "outAudible": 100,
+    "outSilenceMs": 0,
+    "outConceal": 0,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0,
+    "camFps": 10.2,
+    "camWidth": 160,
+    "camHeight": 90,
+    "camFreeze": 0,
+    "shareFps": 17.7,
+    "shareWidth": 640,
+    "shareHeight": 360,
+    "shareFreeze": 0,
+    "sendKbps": 600,
+    "sendWidth": 640,
+    "sendFps": 19,
+    "sendLimit": "none",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 4950 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "joinMs",
+     "value": 453,
+     "op": "<=",
+     "limit": 3000,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 99.3,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "inConceal",
+     "value": 2,
+     "op": "<=",
+     "limit": 1,
+     "pass": false
+    },
+    {
+     "metric": "inSilenceMs",
+     "value": 201,
+     "op": "<=",
+     "limit": 300,
+     "pass": true
+    },
+    {
+     "metric": "shareFps",
+     "value": 17.7,
+     "op": ">=",
+     "limit": 8,
+     "pass": true
+    },
+    {
+     "metric": "shareWidth",
+     "value": 640,
+     "op": ">=",
+     "limit": 1280,
+     "pass": false
+    },
+    {
+     "metric": "shareFreeze",
+     "value": 0,
+     "op": "<=",
+     "limit": 3,
+     "pass": true
+    },
+    {
+     "metric": "camFps",
+     "value": 10.2,
+     "op": ">=",
+     "limit": 5,
+     "pass": true
+    },
+    {
+     "metric": "camFreeze",
+     "value": 0,
+     "op": "<=",
+     "limit": 10,
+     "pass": true
+    }
+   ],
+   "pass": false
+  },
+  {
+   "id": "1m-mobile-4cams",
+   "metrics": {
+    "joinMs": 2005,
+    "joinHeardMs": 2105,
+    "inAudible": 100,
+    "inSilenceMs": 0,
+    "inConceal": 1.5,
+    "outAudible": 96.4,
+    "outSilenceMs": 940,
+    "outConceal": 2.5,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0,
+    "camFps": 10.3,
+    "camWidth": 160,
+    "camHeight": 90,
+    "camFreeze": 16.5,
+    "sendKbps": 53,
+    "sendWidth": 160,
+    "sendFps": 10,
+    "sendLimit": "bandwidth",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "tcp-turn 2532 KiB, udp-sfu 725 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "joinMs",
+     "value": 2005,
+     "op": "<=",
+     "limit": 4000,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "outAudible",
+     "value": 96.4,
+     "op": ">=",
+     "limit": 99,
+     "pass": false
+    },
+    {
+     "metric": "inConceal",
+     "value": 1.5,
+     "op": "<=",
+     "limit": 1,
+     "pass": false
+    },
+    {
+     "metric": "outConceal",
+     "value": 2.5,
+     "op": "<=",
+     "limit": 1,
+     "pass": false
+    },
+    {
+     "metric": "inSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 300,
+     "pass": true
+    },
+    {
+     "metric": "outSilenceMs",
+     "value": 940,
+     "op": "<=",
+     "limit": 300,
+     "pass": false
+    },
+    {
+     "metric": "camFps",
+     "value": 10.3,
+     "op": ">=",
+     "limit": 8,
+     "pass": true
+    },
+    {
+     "metric": "camFreeze",
+     "value": 16.5,
+     "op": "<=",
+     "limit": 8,
+     "pass": false
+    }
+   ],
+   "pass": false
+  },
+  {
+   "id": "1m-mobile-share",
+   "metrics": {
+    "joinMs": 1907,
+    "joinHeardMs": 2028,
+    "inAudible": 100,
+    "inSilenceMs": 0,
+    "inConceal": 1.9,
+    "outAudible": 100,
+    "outSilenceMs": 0,
+    "outConceal": 0.1,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0,
+    "camFps": 9.8,
+    "camWidth": 160,
+    "camHeight": 90,
+    "camFreeze": 29,
+    "shareFps": 10,
+    "shareWidth": 160,
+    "shareHeight": 90,
+    "shareFreeze": 29,
+    "sendKbps": 217,
+    "sendWidth": 640,
+    "sendFps": 16,
+    "sendLimit": "none",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 5015 KiB, tcp-sfu 420 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "joinMs",
+     "value": 1907,
+     "op": "<=",
+     "limit": 4000,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "outAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "inConceal",
+     "value": 1.9,
+     "op": "<=",
+     "limit": 1,
+     "pass": false
+    },
+    {
+     "metric": "outConceal",
+     "value": 0.1,
+     "op": "<=",
+     "limit": 1,
+     "pass": true
+    },
+    {
+     "metric": "inSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 300,
+     "pass": true
+    },
+    {
+     "metric": "outSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 300,
+     "pass": true
+    },
+    {
+     "metric": "shareFps",
+     "value": 10,
+     "op": ">=",
+     "limit": 5,
+     "pass": true
+    },
+    {
+     "metric": "shareWidth",
+     "value": 160,
+     "op": ">=",
+     "limit": 1280,
+     "pass": false
+    },
+    {
+     "metric": "shareFreeze",
+     "value": 29,
+     "op": "<=",
+     "limit": 5,
+     "pass": false
+    },
+    {
+     "metric": "camFps",
+     "value": 9.8,
+     "op": ">=",
+     "limit": 3,
+     "pass": true
+    },
+    {
+     "metric": "camFreeze",
+     "value": 29,
+     "op": "<=",
+     "limit": 15,
+     "pass": false
+    }
+   ],
+   "pass": false
+  },
+  {
+   "id": "clean",
+   "metrics": {
+    "joinMs": 163,
+    "joinHeardMs": 200,
+    "inAudible": 100,
+    "inSilenceMs": 0,
+    "inConceal": 0,
+    "outAudible": 100,
+    "outSilenceMs": 0,
+    "outConceal": 0,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0,
+    "camFps": 19.4,
+    "camWidth": 640,
+    "camHeight": 360,
+    "camFreeze": 0,
+    "sendKbps": 600,
+    "sendWidth": 640,
+    "sendFps": 19,
+    "sendLimit": "none",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 4741 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "joinMs",
+     "value": 163,
+     "op": "<=",
+     "limit": 2000,
+     "pass": true
+    },
+    {
+     "metric": "joinHeardMs",
+     "value": 200,
+     "op": "<=",
+     "limit": 2000,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99.5,
+     "pass": true
+    },
+    {
+     "metric": "outAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99.5,
+     "pass": true
+    },
+    {
+     "metric": "inSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 200,
+     "pass": true
+    },
+    {
+     "metric": "outSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 200,
+     "pass": true
+    },
+    {
+     "metric": "inConceal",
+     "value": 0,
+     "op": "<=",
+     "limit": 0.5,
+     "pass": true
+    },
+    {
+     "metric": "camFps",
+     "value": 19.4,
+     "op": ">=",
+     "limit": 15,
+     "pass": true
+    },
+    {
+     "metric": "camFreeze",
+     "value": 0,
+     "op": "<=",
+     "limit": 1,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "300k",
+   "metrics": {
+    "joinMs": 1281,
+    "joinHeardMs": 1282,
+    "inAudible": 99.9,
+    "inSilenceMs": 19,
+    "inConceal": 0.4,
+    "outAudible": 100,
+    "outSilenceMs": 0,
+    "outConceal": 1.1,
+    "othersAudible": 99.9,
+    "othersSilenceMs": 21,
+    "othersConceal": 0,
+    "camFps": 10.5,
+    "camWidth": 160,
+    "camHeight": 90,
+    "camFreeze": 0,
+    "sendKbps": 120,
+    "sendWidth": 160,
+    "sendFps": 15,
+    "sendLimit": "bandwidth",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 2492 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 99.9,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 21,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "joinMs",
+     "value": 1281,
+     "op": "<=",
+     "limit": 6000,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 99.9,
+     "op": ">=",
+     "limit": 98,
+     "pass": true
+    },
+    {
+     "metric": "outAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 98,
+     "pass": true
+    },
+    {
+     "metric": "inConceal",
+     "value": 0.4,
+     "op": "<=",
+     "limit": 2,
+     "pass": true
+    },
+    {
+     "metric": "outConceal",
+     "value": 1.1,
+     "op": "<=",
+     "limit": 2,
+     "pass": true
+    },
+    {
+     "metric": "inSilenceMs",
+     "value": 19,
+     "op": "<=",
+     "limit": 1000,
+     "pass": true
+    },
+    {
+     "metric": "outSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 1000,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "80k",
+   "metrics": {
+    "joinMs": 5295,
+    "joinHeardMs": 5412,
+    "inAudible": 35.6,
+    "inSilenceMs": 3138,
+    "inConceal": 33.7,
+    "outAudible": 72.5,
+    "outSilenceMs": 3741,
+    "outConceal": 18.1,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0,
+    "camFps": 0,
+    "camWidth": 160,
+    "camHeight": 90,
+    "camFreeze": 95.9,
+    "sendKbps": 30,
+    "sendWidth": 160,
+    "sendFps": 15,
+    "sendLimit": "bandwidth",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "tcp-sfu 492 KiB, udp-sfu 385 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "joinMs",
+     "value": 5295,
+     "op": "<=",
+     "limit": 12000,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 35.6,
+     "op": ">=",
+     "limit": 95,
+     "pass": false
+    },
+    {
+     "metric": "outAudible",
+     "value": 72.5,
+     "op": ">=",
+     "limit": 95,
+     "pass": false
+    },
+    {
+     "metric": "inConceal",
+     "value": 33.7,
+     "op": "<=",
+     "limit": 5,
+     "pass": false
+    },
+    {
+     "metric": "outConceal",
+     "value": 18.1,
+     "op": "<=",
+     "limit": 5,
+     "pass": false
+    },
+    {
+     "metric": "inSilenceMs",
+     "value": 3138,
+     "op": "<=",
+     "limit": 2000,
+     "pass": false
+    },
+    {
+     "metric": "outSilenceMs",
+     "value": 3741,
+     "op": "<=",
+     "limit": 2000,
+     "pass": false
+    }
+   ],
+   "pass": false
+  },
+  {
+   "id": "loss-5",
+   "metrics": {
+    "joinMs": 546,
+    "joinHeardMs": 386,
+    "inAudible": 100,
+    "inSilenceMs": 0,
+    "inConceal": 0,
+    "outAudible": 100,
+    "outSilenceMs": 0,
+    "outConceal": 0,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0,
+    "camFps": 19.6,
+    "camWidth": 640,
+    "camHeight": 360,
+    "camFreeze": 0,
+    "sendKbps": 600,
+    "sendWidth": 640,
+    "sendFps": 19,
+    "sendLimit": "none",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "udp-turn 5339 KiB, tcp-sfu 74 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "outAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "inConceal",
+     "value": 0,
+     "op": "<=",
+     "limit": 1,
+     "pass": true
+    },
+    {
+     "metric": "outConceal",
+     "value": 0,
+     "op": "<=",
+     "limit": 1,
+     "pass": true
+    },
+    {
+     "metric": "camFps",
+     "value": 19.6,
+     "op": ">=",
+     "limit": 14,
+     "pass": true
+    },
+    {
+     "metric": "camFreeze",
+     "value": 0,
+     "op": "<=",
+     "limit": 2,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "delay-200-j60",
+   "metrics": {
+    "joinMs": 2723,
+    "joinHeardMs": 2913,
+    "inAudible": 99.3,
+    "inSilenceMs": 227,
+    "inConceal": 1.4,
+    "outAudible": 99.1,
+    "outSilenceMs": 265,
+    "outConceal": 1.5,
+    "othersAudible": 98.2,
+    "othersSilenceMs": 559,
+    "othersConceal": 1.6,
+    "camFps": 17,
+    "camWidth": 640,
+    "camHeight": 360,
+    "camFreeze": 0,
+    "sendKbps": 120,
+    "sendWidth": 160,
+    "sendFps": 16,
+    "sendLimit": "none",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 6498 KiB, udp-turn 20 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 98.2,
+     "op": ">=",
+     "limit": 99,
+     "pass": false
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 559,
+     "op": "<=",
+     "limit": 500,
+     "pass": false
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "joinMs",
+     "value": 2723,
+     "op": "<=",
+     "limit": 5000,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 99.3,
+     "op": ">=",
+     "limit": 98,
+     "pass": true
+    },
+    {
+     "metric": "outAudible",
+     "value": 99.1,
+     "op": ">=",
+     "limit": 98,
+     "pass": true
+    },
+    {
+     "metric": "inConceal",
+     "value": 1.4,
+     "op": "<=",
+     "limit": 3,
+     "pass": true
+    },
+    {
+     "metric": "outConceal",
+     "value": 1.5,
+     "op": "<=",
+     "limit": 3,
+     "pass": true
+    },
+    {
+     "metric": "camFps",
+     "value": 17,
+     "op": ">=",
+     "limit": 12,
+     "pass": true
+    }
+   ],
+   "pass": false
+  },
+  {
+   "id": "outage-3s",
+   "metrics": {
+    "joinMs": 194,
+    "joinHeardMs": 223,
+    "recoverMs": 338,
+    "manual": 0,
+    "inSilenceMs": 2900,
+    "outSilenceMs": 2961,
+    "othersAudible": 100,
+    "othersSilenceMs": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 1669 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "recoverMs",
+     "value": 338,
+     "op": "<=",
+     "limit": 2000,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "outage-10s",
+   "metrics": {
+    "joinMs": 182,
+    "joinHeardMs": 198,
+    "recoverMs": 1437,
+    "manual": 0,
+    "inSilenceMs": 11480,
+    "outSilenceMs": 11539,
+    "othersAudible": 100,
+    "othersSilenceMs": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 1471 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "recoverMs",
+     "value": 1437,
+     "op": "<=",
+     "limit": 3000,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "outage-40s",
+   "metrics": {
+    "joinMs": 172,
+    "joinHeardMs": 192,
+    "recoverMs": 7105,
+    "manual": 0,
+    "inSilenceMs": 47000,
+    "outSilenceMs": 46740,
+    "othersAudible": 100,
+    "othersSilenceMs": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 1911 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "recoverMs",
+     "value": 7105,
+     "op": "<=",
+     "limit": 5000,
+     "pass": false
+    }
+   ],
+   "pass": false
+  },
+  {
+   "id": "udp-blocked",
+   "metrics": {
+    "joinMs": 298,
+    "joinHeardMs": 315,
+    "inAudible": 100,
+    "inSilenceMs": 0,
+    "inConceal": 0.1,
+    "outAudible": 100,
+    "outSilenceMs": 0,
+    "outConceal": 0.2,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0.1,
+    "camFps": 19.5,
+    "camWidth": 640,
+    "camHeight": 360,
+    "camFreeze": 0,
+    "sendKbps": 600,
+    "sendWidth": 640,
+    "sendFps": 19,
+    "sendLimit": "none",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "tcp-turn 4803 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "joinMs",
+     "value": 298,
+     "op": "<=",
+     "limit": 4000,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "outAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "camFps",
+     "value": 19.5,
+     "op": ">=",
+     "limit": 12,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "udp-cut-midclass",
+   "metrics": {
+    "joinMs": 216,
+    "joinHeardMs": 221,
+    "recoverMs": 2756,
+    "manual": 0,
+    "inSilenceMs": 2506,
+    "outSilenceMs": 2561,
+    "othersAudible": 100,
+    "othersSilenceMs": 0
+   },
+   "notes": [],
+   "path": "tcp-turn 923 KiB, udp-sfu 762 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "recoverMs",
+     "value": 2756,
+     "op": "<=",
+     "limit": 5000,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "server-restart",
+   "metrics": {
+    "joinMs": 188,
+    "joinHeardMs": 196,
+    "recoverMs": 733,
+    "manual": 0,
+    "inSilenceMs": 4302,
+    "outSilenceMs": 4357
+   },
+   "notes": [],
+   "path": "udp-sfu 1556 KiB",
+   "checks": [
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "recoverMs",
+     "value": 733,
+     "op": "<=",
+     "limit": 5000,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "browser-killed",
+   "metrics": {
+    "joinMs": 311,
+    "joinHeardMs": 298,
+    "manual": 0,
+    "recoverMs": 2955,
+    "inSilenceMs": 5678,
+    "outSilenceMs": 6201,
+    "othersAudible": 100,
+    "othersSilenceMs": 0
+   },
+   "notes": [
+    "taps after reopening: 1 (join included)"
+   ],
+   "path": "udp-sfu 1987 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 1,
+     "pass": true
+    },
+    {
+     "metric": "recoverMs",
+     "value": 2955,
+     "op": "<=",
+     "limit": 6000,
+     "pass": true
+    }
+   ],
+   "pass": true
+  },
+  {
+   "id": "share-loss-5",
+   "metrics": {
+    "joinMs": 353,
+    "joinHeardMs": 277,
+    "inAudible": 100,
+    "inSilenceMs": 0,
+    "inConceal": 0,
+    "outAudible": 100,
+    "outSilenceMs": 0,
+    "outConceal": 0,
+    "othersAudible": 100,
+    "othersSilenceMs": 0,
+    "othersConceal": 0,
+    "camFps": 19.5,
+    "camWidth": 640,
+    "camHeight": 360,
+    "camFreeze": 0,
+    "shareFps": 33.1,
+    "shareWidth": 1920,
+    "shareHeight": 1080,
+    "shareFreeze": 0,
+    "sendKbps": 600,
+    "sendWidth": 640,
+    "sendFps": 19,
+    "sendLimit": "none",
+    "manual": 0
+   },
+   "notes": [],
+   "path": "udp-sfu 9928 KiB",
+   "checks": [
+    {
+     "metric": "othersAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "othersSilenceMs",
+     "value": 0,
+     "op": "<=",
+     "limit": 500,
+     "pass": true
+    },
+    {
+     "metric": "manual",
+     "value": 0,
+     "op": "<=",
+     "limit": 0,
+     "pass": true
+    },
+    {
+     "metric": "inAudible",
+     "value": 100,
+     "op": ">=",
+     "limit": 99,
+     "pass": true
+    },
+    {
+     "metric": "shareFps",
+     "value": 33.1,
+     "op": ">=",
+     "limit": 10,
+     "pass": true
+    },
+    {
+     "metric": "shareWidth",
+     "value": 1920,
+     "op": ">=",
+     "limit": 1280,
+     "pass": true
+    },
+    {
+     "metric": "shareFreeze",
+     "value": 0,
+     "op": "<=",
+     "limit": 3,
+     "pass": true
+    }
+   ],
+   "pass": true
+  }
+ ],
+ "minutes": 18.2,
+ "build": "new engine merged into the app"
+}
