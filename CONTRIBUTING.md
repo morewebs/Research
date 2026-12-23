@@ -30,6 +30,10 @@ Note the date, build and environment, and say where your conditions differ from 
 - No personal data, customer details, credentials, internal hostnames or private endpoints. Describe private products by behaviour unless their owner has cleared a name.
 - Define terms that a reader outside the project would not know.
 
+## Checks
+
+Before opening a pull request, run `node .github/scripts/check.mjs` from the repository root. It checks relative Markdown links and parses every JSON, JSONL and CSV data file, and checks JavaScript syntax. CI runs the same step plus Python and shell syntax checks.
+
 ## Style
 
 Short sentences, plain words and exact numbers. Write in the house voice ("we"), but do not claim a team that does not exist. Do not reformat existing data files in an unrelated change.

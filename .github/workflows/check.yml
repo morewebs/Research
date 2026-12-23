@@ -1,0 +1,46 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Check links, data and JavaScript
+        run: node .github/scripts/check.mjs
+
+      - name: Check Python syntax
+        shell: python
+        run: |
+          import ast, pathlib
+          for p in pathlib.Path('.').rglob('*.py'):
+              if 'node_modules' in p.parts:
+                  continue
+              ast.parse(p.read_text(encoding='utf-8'), filename=str(p))
+          print('Python syntax OK')
+
+      - name: Check shell syntax
+        run: |
+          find . -path ./node_modules -prune -o -name '*.sh' -print0 | xargs -0 -r -n1 bash -n
+          echo "Shell syntax OK"
