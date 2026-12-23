@@ -58,3 +58,7 @@ t-new1,"packets held 0.8-2.5 s, quiet rounds only",clean,no,97,97,3,2.9,440,434,
 t-new2,"packets held 0.8-2.5 s, quiet rounds only",clean,no,92.6,92.3,4.5,4.4,1640,1701,15.4,640,5,6
 t-old1,"packets held 0.8-2.5 s, quiet rounds only",clean,no,94,94.5,7.6,8.3,1673,1576,17.7,640,4.9,0
 t-old2,"packets held 0.8-2.5 s, quiet rounds only",clean,no,94,94,7.5,7,1639,1642,17.5,640,5,0
+t-new3,"packets held 0.8-2.5 s, quiet rounds only",clean,no,70.7,72.8,7.9,11.3,3942,2616,5.8,640,51.6,6
+t-old3,"packets held 0.8-2.5 s, quiet rounds only",clean,no,96.8,96.7,7.3,7.9,842,851,18.5,640,0,0
+t-new4,"packets held 0.8-2.5 s, quiet rounds only",clean,no,81.5,84.6,8.8,9.6,1945,2000,11.9,640,34.7,9
+t-old4,"packets held 0.8-2.5 s, quiet rounds only",clean,no,99.7,99.8,6.1,5.7,80,48,18.2,640,3.3,0

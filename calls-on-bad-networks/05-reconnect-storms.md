@@ -1,6 +1,6 @@
 # Reconnect storms
 
-**Status: cause understood, partly fixed, not proven solved.**
+**Status: not solved. The fix so far is not enough: under held packets the new engine still does worse than the old path.**
 
 ## What happened
 
@@ -57,7 +57,7 @@ All on a clean simulated link. "Heard" is in / out. Raw: [rounds.csv](data/round
 | 4 | 2 | 99.2 / 99.3% | 11.4 fps, frozen 34% |
 | 5 | 38 | 48.5 / 45.1% | none |
 
-The collapses line up with the busy rounds. That shows the test computer was part of the problem. It does not clear the engine: a real user's laptop can be just as busy.
+The collapses line up with the busy rounds. That suggested the test computer was part of the problem. It does not clear the engine: a real user's laptop can be just as busy, and the quiet rounds below failed too.
 
 **Same fault, old and new in turn, busy rounds repeated**
 
@@ -67,10 +67,14 @@ The collapses line up with the busy rounds. That shows the test computer was par
 | 1 | old | 94 / 94.5% | 7.6 / 8.3% | 1.7 s | 17.7 fps, frozen 5% | 0 |
 | 2 | new | 92.6 / 92.3% | 4.5 / 4.4% | 1.7 s | 15.4 fps, frozen 5% | 6 |
 | 2 | old | 94 / 94% | 7.5 / 7% | 1.6 s | 17.5 fps, frozen 5% | 0 |
+| 3 | new | 70.7 / 72.8% | 7.9 / 11.3% | 3.9 s | 5.8 fps, frozen 52% | 6 |
+| 3 | old | 96.8 / 96.7% | 7.3 / 7.9% | 0.85 s | 18.5 fps, frozen 0% | 0 |
+| 4 | new | 81.5 / 84.6% | 8.8 / 9.6% | 2.0 s | 11.9 fps, frozen 35% | 9 |
+| 4 | old | 99.7 / 99.8% | 6.1 / 5.7% | 0.08 s | 18.2 fps, frozen 3% | 0 |
 
-Five more rounds were thrown away because the computer was busy: two new (97 / 97.2% and 56.5 / 0% heard) and three old (94–97% heard).
+**On this fault the new engine loses.** On average people were heard 85% of the time (download), against 96% on the old path. It restarted 6–9 times a round; the old path never did. Rounds 3 and 4 went badly with no busy half-seconds at all, so a busy computer is not the explanation there. False alarms were noticed in every round, but that did not stop the restarts.
 
-Read with care: very few rounds, and the fault is random. So far the new engine conceals less voice but is heard no more of the time. Its video froze badly in one round, and neither build is good. The worst result of all, one direction completely silent, was the new engine in a thrown-away round.
+Thirteen more rounds were thrown away because the computer was busy: five new (34–97% heard on the download; in one, nobody heard the upload at all) and eight old (94–100%). They point the same way. Two attempts failed to start the server and were repeated.
 
 ## Lessons
 

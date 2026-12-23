@@ -8,7 +8,7 @@ The subject was a private group-call web app with its own media server (an SFU, 
 
 1. **Lost voice can be repaired cheaply.** Sending copies of earlier audio frames in each packet (RED, RFC 2198) cut patched-over voice from about 28% to 0.4% at 30% download loss. [Media engine](03-media-engine.md)
 2. **A network change can cost under a second.** Median return of sound went from 11–15 s (browser notices the change) and "never" (it does not) to 0–0.98 s. The worst single case was 1.8 s. [Media engine](03-media-engine.md)
-3. **Fast recovery is dangerous.** Reconnecting after 250 ms of silence works on a dead path and backfires on a path that is only late. It caused calls to collapse, and it is not fully solved. [Reconnect storms](05-reconnect-storms.md)
+3. **Fast recovery is dangerous.** Reconnecting after 250 ms of silence works on a dead path and backfires on a path that is only late. It caused calls to collapse, and it is not solved: when packets are held up, the new engine still does worse than the old path. [Reconnect storms](05-reconnect-storms.md)
 4. **A custom voice channel beats RED only on extreme networks.** It took about twice the listener's CPU and up to three times the bandwidth of the built-in path. [Voice protection](04-voice-protection.md)
 5. **Much of a "bad call" has nothing to do with the network.** With the camera off, a person was inaudible in Chrome on a perfect connection. [Why calls fail](06-why-calls-fail.md)
 6. **The test computer lies.** A drifting virtual clock very likely cut video to 10 fps, and other programs using the CPU looked like bugs in our code. [Test bed traps](07-test-bed-traps.md)

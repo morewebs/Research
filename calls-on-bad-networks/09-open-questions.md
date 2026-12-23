@@ -2,7 +2,7 @@
 
 ## Not solved
 
-1. **Reconnect storms.** Is the false-alarm rule enough? It needs many more quiet rounds, old against new.
+1. **Reconnect storms.** The false-alarm rule is not enough: over four quiet rounds each with held packets, people were heard 85% of the time on the new engine and 96% on the old path.
 2. **Video after a restart.** Pictures can stay frozen long after sound is back. Suspects: a bandwidth estimate that starts too low, or a lost keyframe request. Neither is proven.
 3. **80 kbit/s.** The new engine is worse than the old path here. One voice with headers takes about 70 kbit/s before any repair, so several voices do not fit. Ideas: send only the loudest speakers, longer frames, a lower voice bitrate.
 4. **Shared screen at 1 Mbit/s.** It stays at 640 wide or less. The share is sent in one quality, so the server has no sharp, slow version to choose.
@@ -19,7 +19,7 @@
 
 ## Next, in order
 
-1. Finish the old/new comparison with held packets, at least ten quiet rounds each, on a computer doing nothing else.
+1. Find why held packets still cause 6–9 restarts a round, fix it, then repeat the old/new comparison with more quiet rounds on a computer doing nothing else.
 2. Re-run the server's unit tests and all 29 scenarios on the current build. The full results here come from an earlier one.
 3. Repeat the old path's full baseline with the corrected clock, so video can be compared.
 4. Send only the few loudest voices on very slow links and measure 80 kbit/s again.
